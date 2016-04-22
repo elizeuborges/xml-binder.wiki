@@ -1,5 +1,3 @@
-### Associando valores primitivos ao xml
-
 > Dado o xml:
 
 ```xml
