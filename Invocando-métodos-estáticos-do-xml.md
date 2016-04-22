@@ -9,7 +9,7 @@
 ```
 > Utilizando import 
 ```xml
-    <% import static br.com.xxx.ClasseUtilitaria.*%>
+    <% import static br.com.xxx.ClasseUtilitaria.* %>
     <RootTag>
         <TagFixa>Valor Fixo</TagFixa>
         <Tag>${umMetodoEstatico()}</Tag>
