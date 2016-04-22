@@ -3,8 +3,8 @@
 
 ##Exemplos de uso:
 
-* Associando valores primitivos
-* Associando beans
+* [Associando valores primitivos](https://github.com/elizeuborges/xml-binder/wiki/Associando-valores-primitivos)
+* [Associando beans](https://github.com/elizeuborges/xml-binder/wiki/Associando-beans)
 * Invocando métodos do xml
 * Invocando métodos estáticos do xml
 * Alterando o formato padrão das datas
